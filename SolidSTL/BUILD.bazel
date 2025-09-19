@@ -1,0 +1,11 @@
+cc_library(
+    name = "iterator",
+    srcs = ["iterator.h"],
+    copts = ["-std=c++11"],
+)
+
+cc_library(
+    name = "iterator",
+    srcs = ["iterator.h"],
+    copts = ["-std=c++11"],
+)

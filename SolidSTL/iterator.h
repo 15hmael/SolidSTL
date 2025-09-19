@@ -1,0 +1,4 @@
+#ifndef SOLIDSTL_ITERATOR_H_
+#define SOLIDSTL_ITERATOR_H_
+
+#endif // !SOLIDSTL_ITERATOR_H_
