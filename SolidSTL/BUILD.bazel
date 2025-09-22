@@ -5,7 +5,25 @@ cc_library(
 )
 
 cc_library(
-    name = "iterator",
-    srcs = ["iterator.h"],
+    name = "type_traits",
+    srcs = ["type_traits.h"],
     copts = ["-std=c++11"],
+)
+
+cc_library(
+    name = "util",
+    srcs = ["util.h"],
+    copts = ["-std=c++11"],
+    deps = [
+        ":type_traits",
+    ]
+)
+
+cc_binary(
+    name = "util_test",
+    srcs = ["util_test.cc"],
+    copts = ["-std=c++11"],
+    deps = [
+        ":util",
+    ]
 )
